@@ -393,3 +393,25 @@ footer {
     gap: 1rem;
   }
 }
+
+
+/* About section: keep the More About Me link visible */
+.about-actions {
+  display: flex !important;
+  justify-content: flex-start;
+  align-items: center;
+  visibility: visible !important;
+  opacity: 1 !important;
+  margin-top: 1.5rem;
+  width: 100%;
+}
+
+#moreAboutBtn {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 8px;
+  visibility: visible !important;
+  opacity: 1 !important;
+  position: relative;
+  z-index: 2;
+}
